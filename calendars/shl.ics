@@ -342,7 +342,7 @@ DTSTART:20261128T141500
 DTEND:20261128T164500
 UID:shluauki1g3ey
 DESCRIPTION:Game Center: https://www.shl.se/game-center/uauki1g3ey/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Skellefteå Kraft Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -351,7 +351,7 @@ DTSTART:20261128T170000
 DTEND:20261128T193000
 UID:shlzwx8yvhv4j
 DESCRIPTION:Game Center: https://www.shl.se/game-center/zwx8yvhv4j/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Coop Norrbotten Arena
 END:VEVENT
 BEGIN:VEVENT
