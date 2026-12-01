@@ -1302,7 +1302,8 @@ SUMMARY:🏒 | Boston University Terriers @ Cornell Big Red
 DTSTART:20261205T000000
 DTEND:20261205T023000
 UID:ncaa33119
-DESCRIPTION:Streaming: ESPN+
+DESCRIPTION:Live Stats: https://cornellbigred.com/sidearmstats/mhockey/med
+ ia\nStreaming: ESPN+
 LOCATION:Lynah Rink
 END:VEVENT
 BEGIN:VEVENT
@@ -1356,7 +1357,8 @@ SUMMARY:🏒 | Boston University Terriers @ Colgate Raiders
 DTSTART:20261205T220000
 DTEND:20261206T003000
 UID:ncaa33120
-DESCRIPTION:Streaming: ESPN+
+DESCRIPTION:Live Stats: https://colgateathletics.com/sidearmstats/mhockey/
+ summary\nStreaming: ESPN+
 LOCATION:Class of 1965 Arena
 END:VEVENT
 BEGIN:VEVENT
