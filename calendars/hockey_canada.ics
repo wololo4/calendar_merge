@@ -777,7 +777,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | United States  @ Norway 
+SUMMARY:🏒 | United States @ Norway
 DTSTART:20270422T000000
 DTEND:20270422T023000
 UID:hockeycanada5853
@@ -799,7 +799,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Denmark  @ Norway 
+SUMMARY:🏒 | Denmark @ Norway
 DTSTART:20270422T200000
 DTEND:20270422T223000
 UID:hockeycanada5855
@@ -832,7 +832,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Sweden @ Denmark 
+SUMMARY:🏒 | Sweden @ Denmark
 DTSTART:20270423T200000
 DTEND:20270423T223000
 UID:hockeycanada5858
@@ -843,7 +843,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Latvia @ United States 
+SUMMARY:🏒 | Latvia @ United States
 DTSTART:20270424T000000
 DTEND:20270424T023000
 UID:hockeycanada5859
@@ -876,7 +876,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | United States  @ Sweden
+SUMMARY:🏒 | United States @ Sweden
 DTSTART:20270425T000000
 DTEND:20270425T023000
 UID:hockeycanada5862
@@ -887,7 +887,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Norway  @ Latvia
+SUMMARY:🏒 | Norway @ Latvia
 DTSTART:20270425T160000
 DTEND:20270425T183000
 UID:hockeycanada5863
@@ -920,7 +920,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Norway  @ Sweden
+SUMMARY:🏒 | Norway @ Sweden
 DTSTART:20270426T200000
 DTEND:20270426T223000
 UID:hockeycanada5866
@@ -931,7 +931,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Denmark  @ United States 
+SUMMARY:🏒 | Denmark @ United States
 DTSTART:20270427T000000
 DTEND:20270427T023000
 UID:hockeycanada5867
@@ -953,7 +953,7 @@ DESCRIPTION:Tournament: World U18 Championship - Preliminary\nGame Center:
 LOCATION:Amsoil Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Latvia @ Denmark 
+SUMMARY:🏒 | Latvia @ Denmark
 DTSTART:20270427T200000
 DTEND:20270427T223000
 UID:hockeycanada5869
@@ -1094,7 +1094,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Ukraine  @ Sweden
+SUMMARY:🏒 | Ukraine @ Sweden
 DTSTART:20270514T142000
 DTEND:20270514T165000
 UID:hockeycanada5925
@@ -1237,7 +1237,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Germany @ Ukraine 
+SUMMARY:🏒 | Germany @ Ukraine
 DTSTART:20270516T182000
 DTEND:20270516T205000
 UID:hockeycanada5937
@@ -1303,7 +1303,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Ukraine  @ Austria
+SUMMARY:🏒 | Ukraine @ Austria
 DTSTART:20270518T142000
 DTEND:20270518T165000
 UID:hockeycanada5943
@@ -1358,7 +1358,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Slovakia @ Ukraine 
+SUMMARY:🏒 | Slovakia @ Ukraine
 DTSTART:20270519T182000
 DTEND:20270519T205000
 UID:hockeycanada5949
@@ -1435,7 +1435,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Latvia @ Ukraine 
+SUMMARY:🏒 | Latvia @ Ukraine
 DTSTART:20270521T142000
 DTEND:20270521T165000
 UID:hockeycanada5956
@@ -1523,7 +1523,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Finland @ Ukraine 
+SUMMARY:🏒 | Finland @ Ukraine
 DTSTART:20270522T182000
 DTEND:20270522T205000
 UID:hockeycanada5964
@@ -1611,7 +1611,7 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Ukraine  @ Switzerland
+SUMMARY:🏒 | Ukraine @ Switzerland
 DTSTART:20270524T182000
 DTEND:20270524T205000
 UID:hockeycanada5972
@@ -1762,7 +1762,7 @@ DESCRIPTION:Tournament: World Championship - Bronze\nGame Center: https://
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | W61 @ W62 
+SUMMARY:🏒 | W61 @ W62
 DTSTART:20270530T182000
 DTEND:20270530T205000
 UID:hockeycanada5988
