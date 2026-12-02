@@ -30,6 +30,7 @@ CHL_Memorial_Cup:
     parser: hockeytech
     base_url: 
         https://lscluster.hockeytech.com/feed/index.php?feed=modulekit&view=schedule&key=f1aa699db3d81487&client_code=chl
+    league_id: [1, 5]   # 1 = Memorial Cup, 5 = CHL USA Prospects Challenge
     teams: []
 
 DEL:
