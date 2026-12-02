@@ -357,6 +357,8 @@ def handle_del(feeds, league, data):
 def handle_hockeytech(feeds, league, data):
     if league == "Hockey_Canada":
         return handle_hockey_canada(feeds, league, data)
+    if league == "CHL_Memorial_Cup":
+        return handle_chl_tournaments(feeds, league, data)
 
     base_url = data["base_url"]
     seasons = hockeytech_fetch_seasons(base_url)
@@ -415,6 +417,42 @@ def handle_hockey_canada(feeds, league, data):
         for season_id in season_ids:
             url = f"{base_url}&view=schedule&season_id={season_id}"
             feeds.append((league, f"(S{season_id})", url, [], "hockeytech"))
+
+
+# ============================
+# CHL tournaments (Memorial Cup = league 1, USA Prospects Challenge = league 5)
+# ============================
+def handle_chl_tournaments(feeds, league, data):
+    base_url = data["base_url"]  # already contains view=schedule
+    seasons_base = base_url.replace("view=schedule", "view=seasons")
+    season_start, season_end = current_hockey_season_range()
+    seen = set()
+
+    for l in data["league_id"]:
+        seasons_url = f"{seasons_base}&league_id={l}&fmt=json"
+        try:
+            r = requests.get(seasons_url, timeout=REQUEST_TIMEOUT, headers=BROWSER_HEADERS)
+            r.raise_for_status()
+            seasons = r.json()["SiteKit"]["Seasons"]
+        except (requests.exceptions.RequestException, ValueError, KeyError) as e:
+            print(f"[WARN] {league} league_id={l} seasons fetch failed: {e}")
+            continue
+
+        found = False
+        for s in seasons:
+            start = datetime.strptime(s["start_date"], "%Y-%m-%d").date()
+            if start < season_start:
+                continue
+            sid = s["season_id"]
+            if sid in seen:  # guards against the feed ignoring league_id
+                continue
+            seen.add(sid)
+            found = True
+            url = f"{base_url}&league_id={l}&season_id={sid}"
+            feeds.append((league, f"{league} ({s['season_name']})", url, [], "hockeytech"))
+
+        if not found:
+            print(f"[INFO] {league} league_id={l}: no current-season entries")
 
 
 # ============================
@@ -596,7 +634,6 @@ def handle_shl(feeds, league, data):
         )
 
         feeds.append((league, team_name, url, None, "shl"))
-
 
 # ============================
 # UFA JSON feed
