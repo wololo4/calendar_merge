@@ -1,6 +1,7 @@
 import requests
 import json
 from datetime import datetime, date
+from functools import lru_cache
 from utils.calendar import create_calendar
 from parsers.common import parse_iso_datetime_duration, build_description, uid
 from utils.ics import ICSEventBuilder
@@ -23,6 +24,17 @@ HCanada_Tournament = {
     #"?": "World Cup of Hockey", tba 2028
 }
 
+# CHL client (client_code=chl) hosts several "leagues" under one key
+CHL_Tournament = {
+    "1": "Memorial Cup",
+    "5": "CHL USA Prospects Challenge",
+}
+
+SEASON_FEED_KEYS = {
+    "hockeycanada": "a575453e4321c122",
+    "chl": "f1aa699db3d81487",
+}
+
 BROADCASTERS = {
     "LAVAL": {
         "home": ["RDS"]
@@ -35,11 +47,21 @@ BROADCASTERS = {
     }
 }
 
-def fetch_seasons_for_league(league_id):
+
+@lru_cache(maxsize=None)
+def fetch_seasons_for_league(league_id, client_code="hockeycanada"):
+    key = SEASON_FEED_KEYS[client_code]
     url = ("https://lscluster.hockeytech.com/feed/index.php?"
-        "feed=modulekit&view=seasons&client_code=hockeycanada&key=a575453e4321c122"
-        f"&league_id={league_id}")
-    return requests.get(url).json()
+           f"feed=modulekit&view=seasons&client_code={client_code}&key={key}"
+           f"&league_id={league_id}")
+    try:
+        r = requests.get(url, timeout=30)
+        r.raise_for_status()
+        return r.json()
+    except (requests.exceptions.RequestException, ValueError) as e:
+        print(f"[WARN] seasons fetch failed for {client_code} league_id={league_id}: {e}")
+        return {"SiteKit": {"Seasons": []}}
+
 
 def slugify(name):
     return (
@@ -61,6 +83,12 @@ def flo_event_link(flo_id, yyyy, away_slug, home_slug):
     if not flo_id or flo_id == "0":
         return None
     return f"https://www.flohockey.tv/events/{flo_id}-{yyyy}-{away_slug}-vs-{home_slug}"
+
+def chl_game_center(league_id, game_id, home_code, away_code):
+    if str(league_id) == "5":
+        # Prospects Challenge pattern: /games/chl/tpc/<visitor>-<home>/<id>
+        return f"https://chl.ca/games/chl/tpc/{away_code.lower()}-{home_code.lower()}/{game_id}"
+    return f"https://chl.ca/games/chl/chl/{home_code}-{away_code}/{game_id}"
 
 def hockeytech_game_center(league, game_id, yyyy, mm, dd, home_slug, away_slug, home_code, away_code):
     routes = {
@@ -139,10 +167,11 @@ def parse_hockeytech(json_data, team_filter, team_name):
                 continue
 
         game_id = row.get("game_id")
-        home_team = row.get("home_team_name").replace(",", "")
-        away_team = row.get("visiting_team_name").replace(",", "")
-        home_code = row.get("home_team_code")
-        away_code = row.get("visiting_team_code")
+        # .strip(): TPC names come back with trailing spaces ("Team CHL ")
+        home_team = row.get("home_team_name").replace(",", "").strip()
+        away_team = row.get("visiting_team_name").replace(",", "").strip()
+        home_code = (row.get("home_team_code") or "").strip()
+        away_code = (row.get("visiting_team_code") or "").strip()
         venue_raw = row.get("venue_name", "")
         if " - " in venue_raw:
             venue = venue_raw.split(" - ")[0].strip() if " - " in venue_raw else venue_raw
@@ -165,13 +194,15 @@ def parse_hockeytech(json_data, team_filter, team_name):
         flo_id = row.get("flo_core_event_id")
         flo_link = flo_event_link(flo_id, yyyy, away_slug, home_slug)
 
+        is_chl_tournament = (league == "chl" and str(league_id) in CHL_Tournament)
+
         broadcasters = []
         if league == "ahl":
             home_team_upper = home_team.upper()
             team_name_upper = team_name.upper().split('(')[0].strip()
             if team_name_upper == home_team_upper:
                 broadcasters.extend(BROADCASTERS["LAVAL"]["home"])
-        if league == "chl_memorial_cup":
+        if league == "chl" and str(league_id) == "1":  # Memorial Cup
             broadcasters.extend(BROADCASTERS["CHL_MEMORIAL_CUP"]["all"])
         if league == "echl":
             home_team_upper = home_team.upper()
@@ -183,7 +214,7 @@ def parse_hockeytech(json_data, team_filter, team_name):
         
         if league == "hockeycanada":
             broadcasters.extend(BROADCASTERS["CHL_MEMORIAL_CUP"]["all"])
-            seasons_json = fetch_seasons_for_league(league_id)
+            seasons_json = fetch_seasons_for_league(league_id, "hockeycanada")
             season_phase_map = map_season_phases(seasons_json)
 
             tournament_name = HCanada_Tournament.get(str(league_id))
@@ -192,6 +223,14 @@ def parse_hockeytech(json_data, team_filter, team_name):
             current_year = datetime.now().year
             current_season = f"{current_year-1}-{str(current_year)[2:]}"
             game_center = hockeycanada_game_center(league_id, game_id, current_year, current_season)
+        elif is_chl_tournament:
+            seasons_json = fetch_seasons_for_league(league_id, "chl")
+            season_phase_map = map_season_phases(seasons_json)
+
+            tournament_name = CHL_Tournament[str(league_id)]
+            phase_name = season_phase_map.get(str(season_id))
+            tournament = f"{tournament_name} - {phase_name}" if phase_name else tournament_name
+            game_center = chl_game_center(league_id, game_id, home_code, away_code)
         else:
             game_center = hockeytech_game_center(league, game_id, yyyy, mm, dd, home_slug, away_slug, home_code, away_code)
 
@@ -211,9 +250,13 @@ def parse_hockeytech(json_data, team_filter, team_name):
         description_items = [item for item in description_items if item]
         description = build_description(description_items)
 
+        # TPC game IDs (586, 587...) live in their own league, so give them their own UID namespace.
+        # Memorial Cup keeps the plain "chl" prefix so existing UIDs don't change.
+        uid_league = "chl_tpc" if (league == "chl" and str(league_id) == "5") else league
+
         event = (
             ICSEventBuilder()
-            .uid(uid(league, game_id))
+            .uid(uid(uid_league, game_id))
             .start(start_dt)
             .end(end_dt)
             .summary(f"🏒 | {away_team} @ {home_team}")
