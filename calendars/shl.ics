@@ -360,7 +360,7 @@ DTSTART:20261203T180000
 DTEND:20261203T203000
 UID:shludfvrbco71
 DESCRIPTION:Game Center: https://www.shl.se/game-center/udfvrbco71/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Behrn Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +369,7 @@ DTSTART:20261203T180000
 DTEND:20261203T203000
 UID:shlaio3ph6j0x
 DESCRIPTION:Game Center: https://www.shl.se/game-center/aio3ph6j0x/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Husqvarna Garden
 END:VEVENT
 BEGIN:VEVENT
