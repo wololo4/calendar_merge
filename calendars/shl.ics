@@ -378,7 +378,7 @@ DTSTART:20261205T141500
 DTEND:20261205T164500
 UID:shlne5t8dh7um
 DESCRIPTION:Game Center: https://www.shl.se/game-center/ne5t8dh7um/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Visionite Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -387,7 +387,7 @@ DTSTART:20261205T141500
 DTEND:20261205T164500
 UID:shljwgqvr0349
 DESCRIPTION:Game Center: https://www.shl.se/game-center/jwgqvr0349/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Skellefteå Kraft Arena
 END:VEVENT
 BEGIN:VEVENT
