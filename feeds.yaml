@@ -130,9 +130,6 @@ NCAA_ECAC:
 NCAA_EAST:
     parser: ncaa_east
     teams:
-      - name: Boston University Terriers
-        base_url: https://goterriers.com
-        sport_id: 5
       - name: Providence College Friars
         base_url: https://friars.com
         sport_id: 5
