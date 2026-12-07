@@ -71,6 +71,7 @@ CITY_TO_ARENA = {
     "Kalamazoo, MI": "Lawson Ice Arena",
     "Kalamazoo, Mich.": "Lawson Ice Arena",
     "Kalamazoo, Mich. (Waldo Stadium)": "Waldo Stadium",
+    "Kalamazoo, Mich. (Waldo Winter Classic)": "Waldo Stadium",
     "Lawler Rink": "Lawler Arena",
     "Lawson Arena": "Lawson Ice Arena",
     "Lowell, MA": "Tsongas Center",
