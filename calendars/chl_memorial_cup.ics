@@ -23,14 +23,4 @@ DESCRIPTION:Tournament: CHL USA Prospects Challenge - PC26\nGame Center: h
  e
 LOCATION:Centre Vidéotron
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Team USNTDP @ Team CHL
-DTSTART:20261203T020000
-DTEND:20261203T043000
-UID:chl_tpc588
-DESCRIPTION:Tournament: CHL USA Prospects Challenge - PC26\nGame Center: h
- ttps://chl.ca/games/chl/tpc/usntd-chl/588\nStreaming link not yet availabl
- e
-LOCATION:Centre Vidéotron
-END:VEVENT
 END:VCALENDAR
