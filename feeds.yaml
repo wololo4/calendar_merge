@@ -191,7 +191,5 @@ WHL:
     teams:
       - name: Penticton Vees
         team_id: 277
-      - name: Regina Pats
-        team_id: 212
       - name: Saskatoon Blades
         team_id: 213
