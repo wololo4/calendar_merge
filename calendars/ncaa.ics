@@ -1552,8 +1552,8 @@ LOCATION:Herb Brooks National Hockey Center
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Dartmouth College Big Green @ Vermont Catamounts
-DTSTART:20261220T000000
-DTEND:20261220T023000
+DTSTART:20261219T210000
+DTEND:20261219T233000
 UID:ncaa17754
 DESCRIPTION:Streaming: ESPN+
 LOCATION:Gutterson Fieldhouse
@@ -2369,20 +2369,19 @@ DESCRIPTION:Game date to be determined\nLive Stats: http://www.sidearmstat
 LOCATION:TD Garden
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Minnesota Golden Gophers @ Penn State Nittany Lions
-DTSTART:20270212T000000
-DTEND:20270212T023000
-UID:ncaa410485
-DESCRIPTION:Game time to be determined
-LOCATION:Pegula Ice Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Notre Dame Fighting Irish @ Michigan Wolverines
 DTSTART:20270212T050000
 DTEND:20270212T073000
 UID:ncaa409817
 DESCRIPTION:Game time to be determined\nStreaming: None
 LOCATION:Yost Ice Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Minnesota Golden Gophers @ Penn State Nittany Lions
+DTSTART:20270213T000000
+DTEND:20270213T023000
+UID:ncaa410485
+LOCATION:Pegula Ice Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Wisconsin Badgers @ Michigan State Spartans

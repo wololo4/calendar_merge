@@ -1105,17 +1105,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Canada @ United States
-DTSTART:20270514T182000
-DTEND:20270514T205000
-UID:hockeycanada5926
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5926\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:Dusseldorf Dome
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Finland @ Latvia
 DTSTART:20270514T182000
 DTEND:20270514T205000
@@ -1125,6 +1114,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5927\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Canada @ United States
+DTSTART:20270514T182000
+DTEND:20270514T205000
+UID:hockeycanada5926
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5926\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Slovakia @ Denmark
@@ -1138,17 +1138,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Switzerland @ Slovenia
-DTSTART:20270515T142000
-DTEND:20270515T165000
-UID:hockeycanada5929
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5929\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:SAP Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Kazakhstan @ Czechia
 DTSTART:20270515T142000
 DTEND:20270515T165000
@@ -1158,6 +1147,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5930\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:Dusseldorf Dome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Switzerland @ Slovenia
+DTSTART:20270515T142000
+DTEND:20270515T165000
+UID:hockeycanada5929
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5929\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Austria @ Germany
@@ -1248,17 +1248,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Slovenia @ Sweden
-DTSTART:20270517T142000
-DTEND:20270517T165000
-UID:hockeycanada5939
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5939\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:SAP Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Canada @ Norway
 DTSTART:20270517T142000
 DTEND:20270517T165000
@@ -1268,6 +1257,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5940\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:Dusseldorf Dome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Slovenia @ Sweden
+DTSTART:20270517T142000
+DTEND:20270517T165000
+UID:hockeycanada5939
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5939\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Austria @ Finland
@@ -1292,17 +1292,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Kazakhstan @ Denmark
-DTSTART:20270518T142000
-DTEND:20270518T165000
-UID:hockeycanada5944
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5944\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:Dusseldorf Dome
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Ukraine @ Austria
 DTSTART:20270518T142000
 DTEND:20270518T165000
@@ -1312,6 +1301,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5943\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Kazakhstan @ Denmark
+DTSTART:20270518T142000
+DTEND:20270518T165000
+UID:hockeycanada5944
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5944\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Latvia @ Switzerland
@@ -1336,17 +1336,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | United States @ Kazakhstan
-DTSTART:20270519T142000
-DTEND:20270519T165000
-UID:hockeycanada5950
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5950\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:Dusseldorf Dome
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Germany @ Finland
 DTSTART:20270519T142000
 DTEND:20270519T165000
@@ -1356,6 +1345,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5947\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | United States @ Kazakhstan
+DTSTART:20270519T142000
+DTEND:20270519T165000
+UID:hockeycanada5950
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5950\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Slovakia @ Ukraine
@@ -1380,17 +1380,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Sweden @ Austria
-DTSTART:20270520T142000
-DTEND:20270520T165000
-UID:hockeycanada5952
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5952\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:SAP Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Canada @ Slovakia
 DTSTART:20270520T142000
 DTEND:20270520T165000
@@ -1402,15 +1391,15 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Denmark @ Norway
-DTSTART:20270520T182000
-DTEND:20270520T205000
-UID:hockeycanada5955
+SUMMARY:🏒 | Sweden @ Austria
+DTSTART:20270520T142000
+DTEND:20270520T165000
+UID:hockeycanada5952
 DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5955\nTV: RDS\nStreaming link not yet availabl
+ pionship/stats/game-summary/5952\nTV: RDS\nStreaming link not yet availabl
  e
-LOCATION:Dusseldorf Dome
+LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Germany @ Slovakia
@@ -1424,13 +1413,13 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Canada @ Kazakhstan
-DTSTART:20270521T142000
-DTEND:20270521T165000
-UID:hockeycanada5957
+SUMMARY:🏒 | Denmark @ Norway
+DTSTART:20270520T182000
+DTEND:20270520T205000
+UID:hockeycanada5955
 DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5957\nTV: RDS\nStreaming link not yet availabl
+ pionship/stats/game-summary/5955\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:Dusseldorf Dome
 END:VEVENT
@@ -1444,6 +1433,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5956\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Canada @ Kazakhstan
+DTSTART:20270521T142000
+DTEND:20270521T165000
+UID:hockeycanada5957
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5957\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | United States @ Hungary
@@ -1534,17 +1534,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Hungary @ Norway
-DTSTART:20270523T142000
-DTEND:20270523T165000
-UID:hockeycanada5967
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5967\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:Dusseldorf Dome
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Switzerland @ Austria
 DTSTART:20270523T142000
 DTEND:20270523T165000
@@ -1554,6 +1543,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5966\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Hungary @ Norway
+DTSTART:20270523T142000
+DTEND:20270523T165000
+UID:hockeycanada5967
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5967\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Denmark @ Canada
@@ -1578,17 +1578,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Slovakia @ Latvia
-DTSTART:20270524T142000
-DTEND:20270524T165000
-UID:hockeycanada5970
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5970\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:SAP Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Kazakhstan @ Hungary
 DTSTART:20270524T142000
 DTEND:20270524T165000
@@ -1598,6 +1587,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5971\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:Dusseldorf Dome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Slovakia @ Latvia
+DTSTART:20270524T142000
+DTEND:20270524T165000
+UID:hockeycanada5970
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5970\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Czechia @ Slovakia
@@ -1666,17 +1666,6 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
 LOCATION:SAP Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Czechia @ Canada
-DTSTART:20270525T182000
-DTEND:20270525T205000
-UID:hockeycanada5979
-DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
- ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
- pionship/stats/game-summary/5979\nTV: RDS\nStreaming link not yet availabl
- e
-LOCATION:Dusseldorf Dome
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Germany @ Sweden
 DTSTART:20270525T182000
 DTEND:20270525T205000
@@ -1686,6 +1675,17 @@ DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
  pionship/stats/game-summary/5978\nTV: RDS\nStreaming link not yet availabl
  e
 LOCATION:SAP Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Czechia @ Canada
+DTSTART:20270525T182000
+DTEND:20270525T205000
+UID:hockeycanada5979
+DESCRIPTION:Tournament: World Championship - Preliminary\nGame Center: htt
+ ps://www.hockeycanada.ca/en-ca/team-canada/men/national/2025-26/world-cham
+ pionship/stats/game-summary/5979\nTV: RDS\nStreaming link not yet availabl
+ e
+LOCATION:Dusseldorf Dome
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | TBD @ TBD
