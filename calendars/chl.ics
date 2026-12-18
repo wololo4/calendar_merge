@@ -203,4 +203,24 @@ DESCRIPTION:Stage: Quarter-Finals\nRound: Return Game\nGame Center: https:
  da-gothenburg
 LOCATION:LANXESS Arena
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Skellefteå AIK @ Frölunda Gothenburg
+DTSTART:20270112T180000
+DTEND:20270112T203000
+UID:chleu3102
+DESCRIPTION:Stage: Semi-Finals\nRound: First Game\nGame Center: https://ww
+ w.chl.hockey/en/matches/624599513ac9a84a7460bebf/frolunda-gothenburg-vs-sk
+ elleftea-aik
+LOCATION:Frölundaborg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Frölunda Gothenburg @ Skellefteå AIK
+DTSTART:20270119T180000
+DTEND:20270119T203000
+UID:chleu3105
+DESCRIPTION:Stage: Semi-Finals\nRound: Return Game\nGame Center: https://w
+ ww.chl.hockey/en/matches/28fe0cb0364716c5ef01a697/skelleftea-aik-vs-frolun
+ da-gothenburg
+LOCATION:Skellefteå Kraft Arena
+END:VEVENT
 END:VCALENDAR
