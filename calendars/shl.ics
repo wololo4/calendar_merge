@@ -414,7 +414,7 @@ DTSTART:20261219T141500
 DTEND:20261219T164500
 UID:shlloly0ipoqh
 DESCRIPTION:Game Center: https://www.shl.se/game-center/loly0ipoqh/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Coop Norrbotten Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -423,7 +423,7 @@ DTSTART:20261219T170000
 DTEND:20261219T193000
 UID:shlc0xnea9zqj
 DESCRIPTION:Game Center: https://www.shl.se/game-center/c0xnea9zqj/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Malmö Arena
 END:VEVENT
 BEGIN:VEVENT
