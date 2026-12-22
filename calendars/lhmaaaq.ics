@@ -287,6 +287,25 @@ DESCRIPTION:https://www.m18aaa.com/fr/stats/boxscore.html?season=4939&subS
 LOCATION:C. Sportif Desjardins Pav. Paul-Carrière
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Estacades de Trois-Rivières @ Rousseau-Royal Laval-Montré
+ al
+DTSTART:20261217T173000
+DTEND:20261217T200000
+UID:LHMAAAQ1912971
+DESCRIPTION:https://www.m18aaa.com/fr/stats/boxscore.html?season=4939&subS
+ eason=4951&category=5366&game=1912971
+LOCATION:Centre Slush Puppie - Glace Gérik Construction	
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Rousseau-Royal Laval-Montréal @ Grenadiers de Châteauguay
+DTSTART:20261218T140000
+DTEND:20261218T163000
+UID:LHMAAAQ1912990
+DESCRIPTION:https://www.m18aaa.com/fr/stats/boxscore.html?season=4939&subS
+ eason=4951&category=5366&game=1912990
+LOCATION:Centre Slush Puppie - Glace Dilawri Auto
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Vikings de Saint-Eustache @ Rousseau-Royal Laval-Montréal
 DTSTART:20270110T133000
 DTEND:20270110T160000
