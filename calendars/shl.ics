@@ -432,7 +432,7 @@ DTSTART:20261226T141500
 DTEND:20261226T164500
 UID:shltmi21olfzx
 DESCRIPTION:Game Center: https://www.shl.se/game-center/tmi21olfzx/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Skellefteå Kraft Arena
 END:VEVENT
 BEGIN:VEVENT
