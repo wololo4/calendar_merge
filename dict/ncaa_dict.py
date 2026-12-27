@@ -89,6 +89,7 @@ CITY_TO_ARENA = {
     "New Haven, CT": "Ingalls Rink",
     "North Andover, MA": "Lawler Rink",
     "Northfield, Vt.": "Kreitzberg Arena",
+    "Northfield, VT": "Kreitzberg Arena",
     "Omaha, Neb.": "Baxter Arena",
     "Omaha, NE": "Baxter Arena",
     "Orono, ME": "Alfond Arena",
