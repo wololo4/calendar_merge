@@ -437,6 +437,28 @@ DESCRIPTION:Tournament: World U17 Hockey Challenge - Gold\nGame Center: ht
 LOCATION:Sixteen Mile Sports Complex
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | DATE TIME HOME AWAY 26.12.2026 15:10 SCL Tigers 4 : 2 Adler
+  Mannheim 26.12.2026 20:15 Frölunda HC 4 : 3 U.S. Collegiate Selects 27.1
+ 2.2026 15:10 Ilves Tampere 4 : 1 Adler Mannheim 27.12.2026 20:15 HC Davos 
+ 1 : 11 U.S. Collegiate Selects 28.12.2026 15:10 SCL Tigers 2 : 0 Ilves Tam
+ pere 28.12.2026 20:15 Frölunda HC - @ - HC Davos 29.12.2026 15:10 Ilves T
+ ampere - VS - 3. Group Cattini 29.12.2026 20:15 2. Group Cattini - VS - Ad
+ ler Mannheim 30.12.2026 15:10 1. Group Cattini - VS - Winner Game 7 30.12.
+ 2026 20:15 SCL Tigers - VS - Winner Game 8 31.12.2026 12:10 Winner Game 10
+  - VS - Winner Game 9
+DTSTART:20261226T151000
+DTEND:20261226T174000
+UID:spenglercup-gameplan
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Adler Mannheim @ SCL Tigers
+DTSTART:20261226T151000
+DTEND:20261226T174000
+UID:spenglercup-2026-12-26T15:10:00|adler mannheim|scl tigers
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Czechia @ Norway
 DTSTART:20261226T180000
 DTEND:20261226T203000
@@ -446,6 +468,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
  -championship/stats/game-summary/5803\nTV: RDS\nStreaming link not yet ava
  ilable
 LOCATION:Rogers Place
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | U.S. Collegiate Selects @ Frölunda HC
+DTSTART:20261226T201500
+DTEND:20261226T224500
+UID:spenglercup-2026-12-26T20:15:00|u.s. collegiate selects|frölunda hc
+LOCATION:Davos\, Switzerland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Sweden @ Finland
@@ -481,6 +510,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Adler Mannheim @ Ilves Tampere
+DTSTART:20261227T151000
+DTEND:20261227T174000
+UID:spenglercup-2026-12-27T15:10:00|adler mannheim|ilves tampere
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Latvia @ Czechia
 DTSTART:20261227T180000
 DTEND:20261227T203000
@@ -490,6 +526,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
  -championship/stats/game-summary/5807\nTV: RDS\nStreaming link not yet ava
  ilable
 LOCATION:Rogers Place
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | U.S. Collegiate Selects @ HC Davos
+DTSTART:20261227T201500
+DTEND:20261227T224500
+UID:spenglercup-2026-12-27T20:15:00|u.s. collegiate selects|hc davos
+LOCATION:Davos\, Switzerland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Slovakia @ Sweden
@@ -525,6 +568,20 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Ilves Tampere @ SCL Tigers
+DTSTART:20261228T151000
+DTEND:20261228T174000
+UID:spenglercup-2026-12-28T15:10:00|ilves tampere|scl tigers
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | HC Davos @ Frölunda HC
+DTSTART:20261228T201500
+DTEND:20261228T224500
+UID:spenglercup-2026-12-28T20:15:00|hc davos|frölunda hc
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Slovakia @ United States
 DTSTART:20261228T203000
 DTEND:20261228T230000
@@ -547,6 +604,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | 3. Group Cattini @ Ilves Tampere
+DTSTART:20261229T151000
+DTEND:20261229T174000
+UID:spenglercup-2026-12-29T15:10:00|3. group cattini|ilves tampere
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Switzerland @ Czechia
 DTSTART:20261229T180000
 DTEND:20261229T203000
@@ -556,6 +620,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
  -championship/stats/game-summary/5813\nTV: RDS\nStreaming link not yet ava
  ilable
 LOCATION:Rogers Place
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Adler Mannheim @ 2. Group Cattini
+DTSTART:20261229T201500
+DTEND:20261229T224500
+UID:spenglercup-2026-12-29T20:15:00|adler mannheim|2. group cattini
+LOCATION:Davos\, Switzerland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Finland @ United States
@@ -591,6 +662,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Winner Game 7 @ 1. Group Cattini
+DTSTART:20261230T151000
+DTEND:20261230T174000
+UID:spenglercup-2026-12-30T15:10:00|winner game 7|1. group cattini
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Norway @ Latvia
 DTSTART:20261230T190000
 DTEND:20261230T213000
@@ -602,6 +680,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Winner Game 8 @ SCL Tigers
+DTSTART:20261230T201500
+DTEND:20261230T224500
+UID:spenglercup-2026-12-30T20:15:00|winner game 8|scl tigers
+LOCATION:Davos\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Germany @ Slovakia
 DTSTART:20261230T223000
 DTEND:20261231T010000
@@ -611,6 +696,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
  -championship/stats/game-summary/5818\nTV: RDS\nStreaming link not yet ava
  ilable
 LOCATION:Westerner Park Centrium
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Winner Game 9 @ Winner Game 10
+DTSTART:20261231T121000
+DTEND:20261231T144000
+UID:spenglercup-2026-12-31T12:10:00|winner game 9|winner game 10
+LOCATION:Davos\, Switzerland
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Latvia @ Switzerland
