@@ -1,6 +1,7 @@
 import json
 import re
 from datetime import date, datetime, time, timedelta, timezone
+from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
@@ -28,7 +29,6 @@ DATE_PATTERN = re.compile(
     r"|\d{1,2}\s+[A-Za-z]+\s+\d{4}|\d{1,2}\s+[A-Za-z]+)(?=\s|,|$)"
 )
 TIME_PATTERN = re.compile(r"\b(?:[01]?\d|2[0-3]):[0-5]\d\b")
-TEAM_SPLIT_PATTERN = re.compile(r"\s+(?:vs?\.?|@)\s+", re.IGNORECASE)
 
 
 def _season_year():
@@ -90,13 +90,29 @@ def _json_start(value):
     # The Spengler Cup backend emits UTC timestamps without an offset.
     if parsed.tzinfo is None:
         parsed = parsed.replace(tzinfo=timezone.utc)
-    return parsed.astimezone(ZoneInfo("Europe/Zurich"))
+    return parsed.astimezone(ZoneInfo("Europe/Zurich")).replace(tzinfo=None)
 
 
 def _json_game_records(value):
     if isinstance(value, list):
         for item in value:
             yield from _json_game_records(item)
+    elif isinstance(value, str):
+        text = value.strip()
+        if text.startswith(("{", "[")):
+            try:
+                yield from _json_game_records(json.loads(text))
+                return
+            except json.JSONDecodeError:
+                pass
+        decoder = json.JSONDecoder()
+        for match in re.finditer(r"[\[{]", text):
+            try:
+                payload, _ = decoder.raw_decode(text, match.start())
+            except json.JSONDecodeError:
+                continue
+            yield from _json_game_records(payload)
+            break
     elif isinstance(value, dict):
         keys = {re.sub(r"[^a-z]", "", str(key).lower()): item for key, item in value.items()}
         home = next(
@@ -123,6 +139,7 @@ def _json_game_records(value):
                 "away": _team_name(away),
                 "start": _json_start(start) if start_key == "time" else start,
                 "arena": keys.get("arena"),
+                "fullpath": keys.get("fullpath"),
             }
         for item in value.values():
             if isinstance(item, (dict, list)):
@@ -130,12 +147,25 @@ def _json_game_records(value):
 
 
 def _embedded_json_games(soup):
-    for script in soup.select('script[type="application/ld+json"], script[type="application/json"]'):
-        try:
-            payload = json.loads(script.string or script.get_text())
-        except (json.JSONDecodeError, TypeError):
+    decoder = json.JSONDecoder()
+    for script in soup.find_all("script"):
+        text = script.string or script.get_text()
+        if not text.strip():
             continue
-        yield from _json_game_records(payload)
+        try:
+            payload = json.loads(text)
+            yield from _json_game_records(payload)
+            continue
+        except json.JSONDecodeError:
+            pass
+
+        for match in re.finditer(r"[\[{]", text):
+            try:
+                payload, _ = decoder.raw_decode(text, match.start())
+            except json.JSONDecodeError:
+                continue
+            yield from _json_game_records(payload)
+            break
 
 
 def _attribute(element, names):
@@ -168,34 +198,8 @@ def _table_game_record(row):
 def _dom_game_record(element):
     home = _attribute(element, ("data-home-team", "data-home", "data-home-team-name"))
     away = _attribute(element, ("data-away-team", "data-away", "data-away-team-name"))
-
     if not home or not away:
-        for child in element.select("[class]"):
-            classes = " ".join(child.get("class", [])).lower().replace("_", "-")
-            text = child.get_text(" ", strip=True)
-            if not text:
-                continue
-            if not home and any(term in classes for term in ("home-team", "team-home")):
-                home = text
-            elif not away and any(term in classes for term in ("away-team", "team-away", "visitor-team")):
-                away = text
-
-    if not home or not away:
-        images = [
-            image.get("alt", "").strip()
-            for image in element.select("img[alt]")
-            if image.get("alt", "").strip()
-        ]
-        if len(images) == 2:
-            away, home = images
-
-    text = element.get_text(" ", strip=True)
-    if not home or not away:
-        for part in element.find_all(["td", "span", "div", "a"], recursive=True):
-            match = TEAM_SPLIT_PATTERN.split(part.get_text(" ", strip=True), maxsplit=1)
-            if len(match) == 2 and all(match):
-                away, home = match
-                break
+        return None
 
     start = _attribute(element, ("data-start", "data-datetime", "data-date", "datetime"))
     if not start:
@@ -203,33 +207,20 @@ def _dom_game_record(element):
         if time_tag:
             start = time_tag.get("datetime", "")
 
-    if not start:
-        date_text = ""
-        for candidate in element.select("time, [class*='date'], [class*='time']"):
-            candidate_text = candidate.get_text(" ", strip=True)
-            if DATE_PATTERN.search(candidate.get("datetime", "") or candidate_text):
-                date_text = candidate.get("datetime", "") or candidate_text
-                break
-        start = date_text or text
-
-    if home and away:
-        return {
-            "id": _attribute(element, ("data-game-id", "data-event-id", "id")),
-            "home": home,
-            "away": away,
-            "start": start,
-            "text": text,
-        }
-    return None
+    return {
+        "id": _attribute(element, ("data-game-id", "data-event-id", "id")),
+        "home": home,
+        "away": away,
+        "start": start,
+        "arena": _attribute(element, ("data-arena",)),
+        "fullpath": _attribute(element, ("data-fullpath",)),
+    }
 
 
 def _game_records(soup):
     yield from _embedded_json_games(soup)
 
-    candidates = soup.select(
-        "tr, article, [data-home-team][data-away-team], "
-        "[class*='game'], [class*='match'], [class*='fixture']"
-    )
+    candidates = soup.select("tr, [data-home-team][data-away-team]")
     seen = set()
     for element in candidates:
         record = _table_game_record(element) if element.name == "tr" else None
@@ -262,15 +253,22 @@ def parse_spengler_cup_html(html):
         seen.add(event_key)
 
         game_id = record.get("id") or "|".join(event_key)
-        event = (
+        event_builder = (
             ICSEventBuilder()
             .uid(uid("spenglercup-", game_id))
             .start(start)
             .end(start + timedelta(hours=2, minutes=30))
             .summary(f"🏒 | {away} @ {home}")
-            .location(record.get("arena") or "Davos, Switzerland")
-            .build()
         )
+        arena = record.get("arena")
+        if arena:
+            event_builder.location(arena)
+        fullpath = record.get("fullpath")
+        if fullpath:
+            event_builder.description(
+                f"Game Center: {urljoin('https://www.spenglercup.ch', fullpath)}"
+            )
+        event = event_builder.build()
         calendar.add_component(event)
 
     return calendar
