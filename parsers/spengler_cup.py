@@ -235,6 +235,16 @@ def _game_records(soup):
         yield record
 
 
+def _description(record):
+    lines = ["Tournament: Spengler Cup"]
+    fullpath = record.get("fullpath")
+    if fullpath:
+        lines.append(f"Game Center: {urljoin('https://www.spenglercup.ch', fullpath)}")
+    lines.append("TV: TSN")
+    lines.append("Streaming link not yet available")
+    return "\n".join(lines)
+
+
 def parse_spengler_cup_html(html):
     soup = BeautifulSoup(html, "html.parser")
     calendar = create_calendar()
@@ -252,6 +262,11 @@ def parse_spengler_cup_html(html):
             continue
         seen.add(event_key)
 
+        # Times without a zone are Swiss local time; store them as UTC.
+        if start.tzinfo is None:
+            start = start.replace(tzinfo=ZoneInfo("Europe/Zurich"))
+        start = start.astimezone(timezone.utc)
+
         game_id = record.get("id") or "|".join(event_key)
         event_builder = (
             ICSEventBuilder()
@@ -259,15 +274,11 @@ def parse_spengler_cup_html(html):
             .start(start)
             .end(start + timedelta(hours=2, minutes=30))
             .summary(f"🏒 | {away} @ {home}")
+            .description(_description(record))
         )
         arena = record.get("arena")
         if arena:
             event_builder.location(arena)
-        fullpath = record.get("fullpath")
-        if fullpath:
-            event_builder.description(
-                f"Game Center: {urljoin('https://www.spenglercup.ch', fullpath)}"
-            )
         event = event_builder.build()
         calendar.add_component(event)
 
