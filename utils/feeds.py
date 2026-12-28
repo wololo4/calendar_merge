@@ -564,6 +564,11 @@ def handle_nhl(feeds, league, data):
         feeds.append((league, team_name, team["url"], [], "nhl"))
 
 
+@register_parser("spengler_cup")
+def handle_spengler_cup(feeds, league, data):
+    feeds.append(("Hockey_Canada", "Spengler Cup", data["url"], None, "spengler_cup"))
+
+
 # ============================
 # Publication Sports league (LHMAAAQ et LHJAAAQ)
 # ============================

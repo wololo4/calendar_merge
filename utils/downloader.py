@@ -20,6 +20,7 @@ from parsers.vhl import parse_vhl_html
 from parsers.liiga import parse_liiga_json_to_calendar
 from parsers.del_parser import parse_del_html
 from parsers.shl import parse_shl_json_to_calendar
+from parsers.spengler_cup import parse_spengler_cup_html
 
 def parse_responsive_calendar(raw_json, team_name):
     events = []
@@ -135,6 +136,18 @@ def download_del(league, team_name, url, team_filter):
         return league, team_name, None
     calendar = parse_del_html(html, team_name)
     return league, team_name, calendar
+
+
+# ============================
+# Spengler Cup HTML
+# ============================
+@register_downloader("spengler_cup")
+def download_spengler_cup(league, team_name, url, team_filter):
+    html = fetch_html(url)
+    if html is None:
+        return league, team_name, None
+    return league, team_name, parse_spengler_cup_html(html)
+
 
 # ============================
 # HockeyTech JSON
