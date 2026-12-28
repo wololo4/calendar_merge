@@ -220,7 +220,12 @@ def parse_hockeytech(json_data, team_filter, team_name):
             phase_name = season_phase_map.get(str(season_id))
             tournament = f"{tournament_name} - {phase_name}"
             current_year = datetime.now().year
-            current_season = f"{current_year-1}-{str(current_year)[2:]}"
+
+            if str(league_id) == "7":  # World Juniors spans two calendar years
+                season_year = game_date.year if game_date.month >= 7 else game_date.year - 1
+            else:
+                season_year = current_year - 1
+            current_season = f"{season_year}-{str(season_year + 1)[2:]}"
             game_center = hockeycanada_game_center(league_id, game_id, current_year, current_season)
         elif is_chl_tournament:
             seasons_json = fetch_seasons_for_league(league_id, "chl")
