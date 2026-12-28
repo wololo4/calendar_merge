@@ -8,7 +8,6 @@ from utils.ics import ICSEventBuilder
 
 HCanada_Tournament = {
     "7": "World Junior Championship",
-    "8": "Sprengler Cup",
     "10": "World U17 Hockey Challenge",
     "11": "World Junior A Challenge",
     "24": "Telus Cup",

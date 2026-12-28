@@ -51,7 +51,12 @@ Hockey_Canada:
     parser: hockeytech
     base_url: 
         https://lscluster.hockeytech.com/feed/index.php?feed=modulekit&client_code=hockeycanada&key=a575453e4321c122
-    league_id: [7, 8, 10, 11, 24, 26, 27, 32, 34, 38, 45, 54, 56, 86]
+    league_id: [7, 10, 11, 24, 26, 27, 32, 34, 38, 45, 54, 56, 86]
+    teams: []
+
+Spengler_Cup:
+    parser: spengler_cup
+    url: https://www.spenglercup.ch/en/tournament/games-standing
     teams: []
 
 KHL:
