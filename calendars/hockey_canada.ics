@@ -438,11 +438,12 @@ LOCATION:Sixteen Mile Sports Complex
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Adler Mannheim @ SCL Tigers
-DTSTART:20261226T151000
-DTEND:20261226T174000
+DTSTART:20261226T141000Z
+DTEND:20261226T164000Z
 UID:spenglercup-3094
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-26_scl-tigers_adler-mannheim
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-26_scl-tigers_adler-mannheim\nTV: TSN\n
+ Streaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -458,11 +459,12 @@ LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | U.S. Collegiate Selects @ Frölunda HC
-DTSTART:20261226T201500
-DTEND:20261226T224500
+DTSTART:20261226T191500Z
+DTEND:20261226T214500Z
 UID:spenglercup-3095
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-26_frolunda-hc_us-collegiate-selects
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-26_frolunda-hc_us-collegiate-selects\nT
+ V: TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -500,11 +502,12 @@ LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Adler Mannheim @ Ilves Tampere
-DTSTART:20261227T151000
-DTEND:20261227T174000
+DTSTART:20261227T141000Z
+DTEND:20261227T164000Z
 UID:spenglercup-3096
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/2
- /2026-12-27_ilves-tampere_adler-mannheim
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/2/2026-12-27_ilves-tampere_adler-mannheim\nTV: TS
+ N\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -520,11 +523,12 @@ LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | U.S. Collegiate Selects @ HC Davos
-DTSTART:20261227T201500
-DTEND:20261227T224500
+DTSTART:20261227T191500Z
+DTEND:20261227T214500Z
 UID:spenglercup-3097
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/2
- /2026-12-27_hc-davos_us-collegiate-selects
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/2/2026-12-27_hc-davos_us-collegiate-selects\nTV: 
+ TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -562,20 +566,22 @@ LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Ilves Tampere @ SCL Tigers
-DTSTART:20261228T151000
-DTEND:20261228T174000
+DTSTART:20261228T141000Z
+DTEND:20261228T164000Z
 UID:spenglercup-3098
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/3
- /2026-12-28_scl-tigers_ilves-tampere
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/3/2026-12-28_scl-tigers_ilves-tampere\nTV: TSN\nS
+ treaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | HC Davos @ Frölunda HC
-DTSTART:20261228T201500
-DTEND:20261228T224500
+DTSTART:20261228T191500Z
+DTEND:20261228T214500Z
 UID:spenglercup-3099
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/3
- /2026-12-28_frolunda-hc_hc-davos
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/3/2026-12-28_frolunda-hc_hc-davos\nTV: TSN\nStrea
+ ming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -602,11 +608,12 @@ LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | 3. Group Cattini @ Ilves Tampere
-DTSTART:20261229T151000
-DTEND:20261229T174000
+DTSTART:20261229T141000Z
+DTEND:20261229T164000Z
 UID:spenglercup-3100
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-29_ilves-tampere_3-group-cattini
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-29_ilves-tampere_3-group-cattini\nTV: T
+ SN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -622,11 +629,12 @@ LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Adler Mannheim @ 2. Group Cattini
-DTSTART:20261229T201500
-DTEND:20261229T224500
+DTSTART:20261229T191500Z
+DTEND:20261229T214500Z
 UID:spenglercup-3101
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-29_2-group-cattini_adler-mannheim
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-29_2-group-cattini_adler-mannheim\nTV: 
+ TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -664,11 +672,12 @@ LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Winner Game 7 @ 1. Group Cattini
-DTSTART:20261230T151000
-DTEND:20261230T174000
+DTSTART:20261230T141000Z
+DTEND:20261230T164000Z
 UID:spenglercup-3102
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-30_1-group-cattini_winner-game-07
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-30_1-group-cattini_winner-game-07\nTV: 
+ TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -684,11 +693,12 @@ LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Winner Game 8 @ SCL Tigers
-DTSTART:20261230T201500
-DTEND:20261230T224500
+DTSTART:20261230T191500Z
+DTEND:20261230T214500Z
 UID:spenglercup-3103
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-30_scl-tigers_winner-game-08
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-30_scl-tigers_winner-game-08\nTV: TSN\n
+ Streaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -704,11 +714,12 @@ LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Winner Game 9 @ Winner Game 10
-DTSTART:20261231T121000
-DTEND:20261231T144000
+DTSTART:20261231T111000Z
+DTEND:20261231T134000Z
 UID:spenglercup-3104
-DESCRIPTION:Game Center: https://www.spenglercup.ch/en/game/spengler-cup/1
- /2026-12-31_winner-game-10_winner-game-09
+DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
+ .ch/en/game/spengler-cup/1/2026-12-31_winner-game-10_winner-game-09\nTV: T
+ SN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
