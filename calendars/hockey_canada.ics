@@ -607,13 +607,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | 3. Group Cattini @ Ilves Tampere
+SUMMARY:🏒 | HC Davos @ Ilves Tampere
 DTSTART:20261229T141000Z
 DTEND:20261229T164000Z
 UID:spenglercup-3100
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-29_ilves-tampere_3-group-cattini\nTV: T
- SN\nStreaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-29_ilves-tampere_hc-davos\nTV: TSN\nStr
+ eaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -628,13 +628,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Adler Mannheim @ 2. Group Cattini
+SUMMARY:🏒 | Adler Mannheim @ U.S. Collegiate Selects
 DTSTART:20261229T191500Z
 DTEND:20261229T214500Z
 UID:spenglercup-3101
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-29_2-group-cattini_adler-mannheim\nTV: 
- TSN\nStreaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-29_us-collegiate-selects_adler-mannheim
+ \nTV: TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -671,13 +671,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Winner Game 7 @ 1. Group Cattini
+SUMMARY:🏒 | Winner Game 7 @ Frölunda HC
 DTSTART:20261230T141000Z
 DTEND:20261230T164000Z
 UID:spenglercup-3102
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-30_1-group-cattini_winner-game-07\nTV: 
- TSN\nStreaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-30_frolunda-hc_winner-game-07\nTV: TSN
+ \nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT

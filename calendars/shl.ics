@@ -441,7 +441,7 @@ DTSTART:20261228T180000
 DTEND:20261228T203000
 UID:shlcmhztdfp6a
 DESCRIPTION:Game Center: https://www.shl.se/game-center/cmhztdfp6a/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Saab Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -450,7 +450,7 @@ DTSTART:20261228T180000
 DTEND:20261228T203000
 UID:shlq8r10nmm9v
 DESCRIPTION:Game Center: https://www.shl.se/game-center/q8r10nmm9v/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:SCA Arena
 END:VEVENT
 BEGIN:VEVENT
