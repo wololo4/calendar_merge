@@ -671,13 +671,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Winner Game 7 @ Frölunda HC
+SUMMARY:🏒 | Ilves Tampere @ Frölunda HC
 DTSTART:20261230T141000Z
 DTEND:20261230T164000Z
 UID:spenglercup-3102
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-30_frolunda-hc_winner-game-07\nTV: TSN
- \nStreaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-30_frolunda-hc_ilves-tampere\nTV: TSN\n
+ Streaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -692,13 +692,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Winner Game 8 @ SCL Tigers
+SUMMARY:🏒 | U.S. Collegiate Selects @ SCL Tigers
 DTSTART:20261230T191500Z
 DTEND:20261230T214500Z
 UID:spenglercup-3103
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-30_scl-tigers_winner-game-08\nTV: TSN\n
- Streaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-30_scl-tigers_us-collegiate-selects\nTV
+ : TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT
