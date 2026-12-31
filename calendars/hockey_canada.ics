@@ -713,13 +713,13 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Westerner Park Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Winner Game 9 @ Winner Game 10
+SUMMARY:🏒 | Frölunda HC @ U.S. Collegiate Selects
 DTSTART:20261231T111000Z
 DTEND:20261231T134000Z
 UID:spenglercup-3104
 DESCRIPTION:Tournament: Spengler Cup\nGame Center: https://www.spenglercup
- .ch/en/game/spengler-cup/1/2026-12-31_winner-game-10_winner-game-09\nTV: T
- SN\nStreaming link not yet available
+ .ch/en/game/spengler-cup/1/2026-12-31_us-collegiate-selects_frolunda-hc\nT
+ V: TSN\nStreaming link not yet available
 LOCATION:VAT Arena
 END:VEVENT
 BEGIN:VEVENT

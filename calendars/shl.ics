@@ -459,7 +459,7 @@ DTSTART:20261230T180000
 DTEND:20261230T203000
 UID:shlzc316v7i9u
 DESCRIPTION:Game Center: https://www.shl.se/game-center/zc316v7i9u/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Coop Norrbotten Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -468,7 +468,7 @@ DTSTART:20261230T180000
 DTEND:20261230T203000
 UID:shlsskozrqaid
 DESCRIPTION:Game Center: https://www.shl.se/game-center/sskozrqaid/qa98unl
- bd6/?state=pre-game
+ bd6/?state=post-game
 LOCATION:Visionite Arena
 END:VEVENT
 BEGIN:VEVENT
