@@ -389,20 +389,18 @@ UID:ncaa20701
 LOCATION:Yost Ice Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ UMass Lowell Riverhawks
-DTSTART:20261023T230500
-DTEND:20261024T013500
-UID:ncaa12602
-DESCRIPTION:Live Stats: https://goriverhawks.com/sidearmstats/mhockey/summ
- ary
-LOCATION:Tsongas Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Alaska Anchorage Seawolves @ Miami RedHawks
 DTSTART:20261023T230500
 DTEND:20261024T013500
 UID:ncaa20887
 LOCATION:Goggin Ice Center
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Providence College Friars @ UMass Lowell Riverhawks
+DTSTART:20261023T231500
+DTEND:20261024T014500
+UID:ncaa12602
+LOCATION:Tsongas Center
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Bemidji State Beavers @ Minnesota Duluth Bulldogs
@@ -711,8 +709,6 @@ SUMMARY:🏒 | Providence College Friars @ UConn Huskies
 DTSTART:20261107T220000
 DTEND:20261108T003000
 UID:ncaa12606
-DESCRIPTION:Live Stats: https://www.statbroadcast.com/events/statmonitr.ph
- p?gid=conn
 LOCATION:Toscano Ice Forum
 END:VEVENT
 BEGIN:VEVENT
@@ -795,20 +791,20 @@ DESCRIPTION:Game time to be determined\nStreaming: None
 LOCATION:Yost Ice Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Dartmouth College Big Green @ Quinnipiac Bobcats
-DTSTART:20261114T000000
-DTEND:20261114T023000
-UID:ncaa17367
-DESCRIPTION:Streaming: SNY
-LOCATION:M&T Bank Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Merrimack Warriors @ Providence College Friars
 DTSTART:20261114T000000
 DTEND:20261114T023000
 UID:ncaa12607
 DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
 LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Dartmouth College Big Green @ Quinnipiac Bobcats
+DTSTART:20261114T000000
+DTEND:20261114T023000
+UID:ncaa17367
+DESCRIPTION:Streaming: SNY
+LOCATION:M&T Bank Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Colorado College Tigers @ Western Michigan Broncos
@@ -894,6 +890,15 @@ UID:ncaa20816
 LOCATION:Goggin Ice Center
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Providence College Friars @ Merrimack Warriors
+DTSTART:20261115T000000
+DTEND:20261115T023000
+UID:ncaa12608
+DESCRIPTION:Live Stats: https://merrimackathletics.com/sidearmstats/mhocke
+ y/summary
+LOCATION:Lawler Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Alaska Anchorage Seawolves @ Minnesota Golden Gophers
 DTSTART:20261115T000000
 DTEND:20261115T023000
@@ -916,15 +921,6 @@ DTEND:20261115T023000
 UID:ncaa17369
 DESCRIPTION:Streaming: ESPN+
 LOCATION:Hobey Baker Rink
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ Merrimack Warriors
-DTSTART:20261115T000000
-DTEND:20261115T023000
-UID:ncaa12608
-DESCRIPTION:Live Stats: https://merrimackathletics.com/sidearmstats/mhocke
- y/summary
-LOCATION:Lawler Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Minnesota Duluth Bulldogs @ St. Cloud State Huskies
@@ -959,11 +955,9 @@ LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Providence College Friars @ UMass Minutemen
-DTSTART:20261119T230000
-DTEND:20261120T013000
+DTSTART:20261120T000000
+DTEND:20261120T023000
 UID:ncaa12609
-DESCRIPTION:Live Stats: https://stats.statbroadcast.com/broadcast/?id=6778
- 96
 LOCATION:Mullins Center
 END:VEVENT
 BEGIN:VEVENT
@@ -1053,10 +1047,11 @@ LOCATION:Munn Ice Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | UMass Minutemen @ Providence College Friars
-DTSTART:20261121T220000
-DTEND:20261122T003000
+DTSTART:20261121T050000
+DTEND:20261121T073000
 UID:ncaa12610
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+DESCRIPTION:Game date to be determined\nLive Stats: https://friars.com/sid
+ earmstats/mhockey/summary
 LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -1125,7 +1120,6 @@ SUMMARY:🏒 | Providence College Friars @ Minnesota Duluth Bulldogs
 DTSTART:20261127T140000
 DTEND:20261127T163000
 UID:ncaa12611
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/
 LOCATION:The O2 Belfast
 END:VEVENT
 BEGIN:VEVENT
@@ -1183,11 +1177,11 @@ DESCRIPTION:Streaming: ESPN+
 LOCATION:Bright-Landry Hockey Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ UConn Huskies
-DTSTART:20261128T190000
-DTEND:20261128T213000
+SUMMARY:🏒 | Providence College Friars @ To be determined
+DTSTART:20261128T050000
+DTEND:20261128T073000
 UID:ncaa12612
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/
+DESCRIPTION:Game date to be determined
 LOCATION:The O2 Belfast
 END:VEVENT
 BEGIN:VEVENT
@@ -1354,20 +1348,20 @@ DESCRIPTION:Streaming: ESPN+
 LOCATION:Class of 1965 Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Minnesota Golden Gophers @ Notre Dame Fighting Irish
-DTSTART:20261205T220000
-DTEND:20261206T003000
-UID:ncaa410482
-DESCRIPTION:Streaming: NBC Sports Network | Peacock
-LOCATION:Compton Family Ice Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Providence College Friars @ Vermont Catamounts
 DTSTART:20261205T220000
 DTEND:20261206T003000
 UID:ncaa12613
 DESCRIPTION:Live Stats: http://www.sidearmstats.com/uvmsid/mhockey/
 LOCATION:Gutterson Fieldhouse
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Minnesota Golden Gophers @ Notre Dame Fighting Irish
+DTSTART:20261205T220000
+DTEND:20261206T003000
+UID:ncaa410482
+DESCRIPTION:Streaming: NBC Sports Network | Peacock
+LOCATION:Compton Family Ice Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Miami RedHawks @ Western Michigan Broncos
@@ -1432,20 +1426,20 @@ DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey\nStreaming:
 LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Minnesota Golden Gophers @ Michigan State Spartans
-DTSTART:20261212T000000
-DTEND:20261212T023000
-UID:ncaa410050
-DESCRIPTION:Streaming: BTN
-LOCATION:Munn Ice Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | New Hampshire Wildcats @ Providence College Friars
 DTSTART:20261212T000000
 DTEND:20261212T023000
 UID:ncaa12614
 DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
 LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Minnesota Golden Gophers @ Michigan State Spartans
+DTSTART:20261212T000000
+DTEND:20261212T023000
+UID:ncaa410050
+DESCRIPTION:Streaming: BTN
+LOCATION:Munn Ice Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Denver Pioneers @ St. Cloud State Huskies
@@ -1605,10 +1599,11 @@ LOCATION:Fiserv Forum
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | St. Thomas Tommies @ Providence College Friars
-DTSTART:20270101T220000
-DTEND:20270102T003000
+DTSTART:20270101T050000
+DTEND:20270101T073000
 UID:ncaa12615
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+DESCRIPTION:Game date to be determined\nLive Stats: https://friars.com/sid
+ earmstats/mhockey/summary
 LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -1643,10 +1638,11 @@ LOCATION:Herb Brooks National Hockey Center
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | St. Thomas Tommies @ Providence College Friars
-DTSTART:20270102T220000
-DTEND:20270103T003000
+DTSTART:20270102T050000
+DTEND:20270102T073000
 UID:ncaa12616
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+DESCRIPTION:Game date to be determined\nLive Stats: https://friars.com/sid
+ earmstats/mhockey/summary
 LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -1697,20 +1693,20 @@ DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey\nStreaming:
 LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Princeton Tigers @ Dartmouth College Big Green
-DTSTART:20270109T000000
-DTEND:20270109T023000
-UID:ncaa17379
-DESCRIPTION:Streaming: ESPN+
-LOCATION:Thompson Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Providence College Friars @ Maine Black Bears
 DTSTART:20270109T000000
 DTEND:20270109T023000
 UID:ncaa12617
 DESCRIPTION:Live Stats: https://goblackbears.com/sidearmstats/mhockey
 LOCATION:Alfond Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Princeton Tigers @ Dartmouth College Big Green
+DTSTART:20270109T000000
+DTEND:20270109T023000
+UID:ncaa17379
+DESCRIPTION:Streaming: ESPN+
+LOCATION:Thompson Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Denver Pioneers @ Western Michigan Broncos
@@ -1794,6 +1790,14 @@ DESCRIPTION:Streaming: ESPN+
 LOCATION:Mullins Center
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Providence College Friars @ Maine Black Bears
+DTSTART:20270110T000000
+DTEND:20270110T023000
+UID:ncaa12618
+DESCRIPTION:Live Stats: https://goblackbears.com/sidearmstats/mhockey
+LOCATION:Alfond Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Michigan Wolverines @ Minnesota Golden Gophers
 DTSTART:20270110T000000
 DTEND:20270110T023000
@@ -1808,14 +1812,6 @@ DTEND:20270110T023000
 UID:ncaa17381
 DESCRIPTION:Streaming: ESPN+
 LOCATION:Thompson Arena
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ Maine Black Bears
-DTSTART:20270110T000000
-DTEND:20270110T023000
-UID:ncaa12618
-DESCRIPTION:Live Stats: https://goblackbears.com/sidearmstats/mhockey
-LOCATION:Alfond Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | St. Cloud State Huskies @ St. Thomas Tommies
@@ -1849,19 +1845,20 @@ DESCRIPTION:Streaming: B1G+
 LOCATION:Value City Arena
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Boston College Eagles @ Providence College Friars
+DTSTART:20270116T000000
+DTEND:20270116T023000
+UID:ncaa12619
+DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | St. Lawrence Saints @ Dartmouth College Big Green
 DTSTART:20270116T000000
 DTEND:20270116T023000
 UID:ncaa17383
 DESCRIPTION:Streaming: ESPN+
 LOCATION:Thompson Arena
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ Boston College Eagles
-DTSTART:20270116T000000
-DTEND:20270116T023000
-UID:ncaa12620
-LOCATION:Conte Forum
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Omaha Mavericks @ Western Michigan Broncos
@@ -1919,19 +1916,18 @@ DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey\nStreaming:
 LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Boston College Eagles @ Providence College Friars
-DTSTART:20270116T230000
-DTEND:20270117T013000
-UID:ncaa12619
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Omaha Mavericks @ Western Michigan Broncos
 DTSTART:20270116T230000
 DTEND:20270117T013000
 UID:ncaa20704
 LOCATION:Lawson Ice Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Providence College Friars @ Boston College Eagles
+DTSTART:20270117T000000
+DTEND:20270117T023000
+UID:ncaa12620
+LOCATION:Conte Forum
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Clarkson Golden Knights @ Dartmouth College Big Green
@@ -1997,14 +1993,6 @@ DESCRIPTION:Streaming: B1G+
 LOCATION:Pegula Ice Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Providence College Friars @ Boston University Terriers
-DTSTART:20270123T000000
-DTEND:20270123T023000
-UID:ncaa12621
-DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey
-LOCATION:Agganis Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Arizona State Sun Devils @ Miami RedHawks
 DTSTART:20270123T000500
 DTEND:20270123T023500
@@ -2056,14 +2044,6 @@ DTEND:20270123T073000
 UID:ncaa409812
 DESCRIPTION:Game time to be determined\nStreaming: None
 LOCATION:Yost Ice Arena
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Boston University Terriers @ Providence College Friars
-DTSTART:20270123T223000
-DTEND:20270124T010000
-UID:ncaa12622
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Boston University Terriers @ Providence College Friars
@@ -2158,6 +2138,15 @@ DESCRIPTION:Game time to be determined\nStreaming: None
 LOCATION:Lawson Ice Arena
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Maine Black Bears @ Providence College Friars
+DTSTART:20270130T050000
+DTEND:20270130T073000
+UID:ncaa12623
+DESCRIPTION:Game date to be determined\nLive Stats: https://friars.com/sid
+ earmstats/mhockey/summary
+LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Wisconsin Badgers @ Ohio State Buckeyes
 DTSTART:20270130T220000
 DTEND:20270131T003000
@@ -2171,14 +2160,6 @@ DTSTART:20270130T220000
 DTEND:20270131T003000
 UID:ncaa20702
 LOCATION:Waldo Stadium
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Maine Black Bears @ Providence College Friars
-DTSTART:20270130T230000
-DTEND:20270131T013000
-UID:ncaa12623
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Bemidji State Beavers @ Minnesota State Mavericks
@@ -2306,10 +2287,11 @@ LOCATION:To be determined
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Long Island Sharks @ Providence College Friars
-DTSTART:20270206T210000
-DTEND:20270206T233000
+DTSTART:20270206T050000
+DTEND:20270206T073000
 UID:ncaa12625
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+DESCRIPTION:Game date to be determined\nLive Stats: https://friars.com/sid
+ earmstats/mhockey/summary
 LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -2375,6 +2357,14 @@ DESCRIPTION:Game time to be determined\nStreaming: None
 LOCATION:Yost Ice Arena
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🏒 | Vermont Catamounts @ Providence College Friars
+DTSTART:20270213T000000
+DTEND:20270213T023000
+UID:ncaa12626
+DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
+LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🏒 | Minnesota Golden Gophers @ Penn State Nittany Lions
 DTSTART:20270213T000000
 DTEND:20270213T023000
@@ -2396,14 +2386,6 @@ DTEND:20270213T023000
 UID:ncaa17387
 DESCRIPTION:Streaming: ESPN+
 LOCATION:Thompson Arena
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Vermont Catamounts @ Providence College Friars
-DTSTART:20270213T000000
-DTEND:20270213T023000
-UID:ncaa12626
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Denver Pioneers @ Miami RedHawks
@@ -2457,14 +2439,6 @@ DTEND:20270214T013000
 UID:ncaa410059
 DESCRIPTION:Streaming: B1G+
 LOCATION:Munn Ice Arena
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏒 | Vermont Catamounts @ Providence College Friars
-DTSTART:20270213T230000
-DTEND:20270214T013000
-UID:ncaa12627
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Denver Pioneers @ Miami RedHawks
@@ -2529,20 +2503,20 @@ DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey\nStreaming:
 LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Cornell Big Red @ Dartmouth College Big Green
-DTSTART:20270220T000000
-DTEND:20270220T023000
-UID:ncaa17357
-DESCRIPTION:Streaming: ESPN+
-LOCATION:Thompson Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Northeastern Huskies @ Providence College Friars
 DTSTART:20270220T000000
 DTEND:20270220T023000
 UID:ncaa12628
 DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
 LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Cornell Big Red @ Dartmouth College Big Green
+DTSTART:20270220T000000
+DTEND:20270220T023000
+UID:ncaa17357
+DESCRIPTION:Streaming: ESPN+
+LOCATION:Thompson Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Minnesota Duluth Bulldogs @ Western Michigan Broncos
@@ -2622,14 +2596,6 @@ DESCRIPTION:Streaming: BTN
 LOCATION:Lambeau Field
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Northeastern Huskies @ Providence College Friars
-DTSTART:20270221T000000
-DTEND:20270221T023000
-UID:ncaa12629
-DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
-LOCATION:Schneider Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Augustana Vikings @ Bemidji State Beavers
 DTSTART:20270221T000700
 DTEND:20270221T023700
@@ -2669,14 +2635,6 @@ DESCRIPTION:Streaming: ESPN+
 LOCATION:Conte Forum
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Dartmouth College Big Green @ Clarkson Golden Knights
-DTSTART:20270227T000000
-DTEND:20270227T023000
-UID:ncaa17293
-DESCRIPTION:Streaming: SNY
-LOCATION:Cheel Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | Providence College Friars @ New Hampshire Wildcats
 DTSTART:20270227T000000
 DTEND:20270227T023000
@@ -2684,6 +2642,14 @@ UID:ncaa12630
 DESCRIPTION:Live Stats: https://unhwildcats.com/sidearmstats/mhockey/summa
  ry
 LOCATION:Whittemore Center
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Dartmouth College Big Green @ Clarkson Golden Knights
+DTSTART:20270227T000000
+DTEND:20270227T023000
+UID:ncaa17293
+DESCRIPTION:Streaming: SNY
+LOCATION:Cheel Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | Western Michigan Broncos @ Miami RedHawks
@@ -2755,20 +2721,20 @@ DESCRIPTION:Live Stats: http://www.sidearmstats.com/bu/mhockey\nStreaming:
 LOCATION:Agganis Arena
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Dartmouth College Big Green @ St. Lawrence Saints
-DTSTART:20270228T000000
-DTEND:20270228T023000
-UID:ncaa17391
-DESCRIPTION:Streaming: ESPN+
-LOCATION:Appleton Arena
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏒 | New Hampshire Wildcats @ Providence College Friars
 DTSTART:20270228T000000
 DTEND:20270228T023000
 UID:ncaa12631
 DESCRIPTION:Live Stats: https://friars.com/sidearmstats/mhockey/summary
 LOCATION:Schneider Arena
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏒 | Dartmouth College Big Green @ St. Lawrence Saints
+DTSTART:20270228T000000
+DTEND:20270228T023000
+UID:ncaa17391
+DESCRIPTION:Streaming: ESPN+
+LOCATION:Appleton Arena
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | St. Thomas Tommies @ St. Cloud State Huskies
