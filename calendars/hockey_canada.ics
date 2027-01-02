@@ -767,7 +767,7 @@ DESCRIPTION:Tournament: World Junior Championship - Preliminary\nGame Cent
 LOCATION:Marchant Crane Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Norway @ Germany
+SUMMARY:🏒 | Germany @ Norway
 DTSTART:20270102T160000
 DTEND:20270102T183000
 UID:hockeycanada5823
@@ -778,7 +778,7 @@ DESCRIPTION:Tournament: World Junior Championship - Relegation\nGame Cente
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Switzerland @ Finland
+SUMMARY:🏒 | Finland @ Switzerland
 DTSTART:20270102T180000
 DTEND:20270102T203000
 UID:hockeycanada5824
@@ -789,7 +789,7 @@ DESCRIPTION:Tournament: World Junior Championship - Quarterfinal\nGame Cen
 LOCATION:Marchant Crane Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Sweden @ Czechia
+SUMMARY:🏒 | Czechia @ Sweden
 DTSTART:20270102T203000
 DTEND:20270102T230000
 UID:hockeycanada5825
@@ -800,7 +800,7 @@ DESCRIPTION:Tournament: World Junior Championship - Quarterfinal\nGame Cen
 LOCATION:Rogers Place
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Latvia @ United States
+SUMMARY:🏒 | United States @ Latvia
 DTSTART:20270102T230000
 DTEND:20270103T013000
 UID:hockeycanada5826
@@ -811,7 +811,7 @@ DESCRIPTION:Tournament: World Junior Championship - Quarterfinal\nGame Cen
 LOCATION:Marchant Crane Centrium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Slovakia @ Canada
+SUMMARY:🏒 | Canada @ Slovakia
 DTSTART:20270103T013000
 DTEND:20270103T040000
 UID:hockeycanada5827

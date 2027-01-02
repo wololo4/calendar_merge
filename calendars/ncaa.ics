@@ -1590,12 +1590,12 @@ DESCRIPTION:Streaming: None
 LOCATION:Fiserv Forum
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏒 | Wisconsin Badgers @ To be determined
+SUMMARY:🏒 | Wisconsin Badgers @ Massachusetts Minutemen
 DTSTART:20261231T013000
 DTEND:20261231T040000
 UID:ncaa412798
 DESCRIPTION:Streaming: B1G+
-LOCATION:Fiserv Forum
+LOCATION:Milwaukee\, WI
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏒 | St. Thomas Tommies @ Providence College Friars
